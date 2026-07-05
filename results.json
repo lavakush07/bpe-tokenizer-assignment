@@ -1,0 +1,65 @@
+{
+  "vocab_size": 10000,
+  "languages": [
+    "english",
+    "hindi",
+    "telugu",
+    "marathi"
+  ],
+  "statistics": {
+    "english": {
+      "unique_words": 2926,
+      "total_tokens": 14378,
+      "ratio": 0.2035,
+      "text_length": 64971
+    },
+    "hindi": {
+      "unique_words": 928,
+      "total_tokens": 10353,
+      "ratio": 0.0896,
+      "text_length": 43596
+    },
+    "telugu": {
+      "unique_words": 609,
+      "total_tokens": 4635,
+      "ratio": 0.1314,
+      "text_length": 19822
+    },
+    "marathi": {
+      "unique_words": 804,
+      "total_tokens": 6979,
+      "ratio": 0.1152,
+      "text_length": 31986
+    }
+  },
+  "score_info": {
+    "ratios": {
+      "english": 0.2035053554040896,
+      "hindi": 0.0896358543417367,
+      "telugu": 0.1313915857605178,
+      "marathi": 0.11520275111047427
+    },
+    "sorted_ratios": [
+      [
+        "hindi",
+        0.0896358543417367
+      ],
+      [
+        "marathi",
+        0.11520275111047427
+      ],
+      [
+        "telugu",
+        0.1313915857605178
+      ],
+      [
+        "english",
+        0.2035053554040896
+      ]
+    ],
+    "x_min": 0.0896358543417367,
+    "x_max": 0.2035053554040896,
+    "difference": 0.1138695010623529,
+    "score": 8781.98280198328
+  }
+}

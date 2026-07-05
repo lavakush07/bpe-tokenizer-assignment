@@ -1,0 +1,10 @@
+[build]
+  publish = "."
+  command = "echo 'Static site - no build required'"
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    Access-Control-Allow-Origin = "*"
+    X-Frame-Options = "DENY"
+    X-Content-Type-Options = "nosniff"
