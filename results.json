@@ -1,5 +1,5 @@
 {
-  "vocab_size": 10000,
+  "vocab_size": 9786,
   "languages": [
     "english",
     "hindi",
@@ -8,58 +8,63 @@
   ],
   "statistics": {
     "english": {
-      "unique_words": 2926,
-      "total_tokens": 14378,
-      "ratio": 0.2035,
-      "text_length": 64971
+      "total_words": 26850,
+      "unique_words": 1416,
+      "total_tokens": 31320,
+      "fertility": 1.16648,
+      "text_length": 174999
     },
     "hindi": {
-      "unique_words": 928,
-      "total_tokens": 10353,
-      "ratio": 0.0896,
-      "text_length": 43596
+      "total_words": 25180,
+      "unique_words": 1225,
+      "total_tokens": 27560,
+      "fertility": 1.094519,
+      "text_length": 135559
     },
     "telugu": {
-      "unique_words": 609,
-      "total_tokens": 4635,
-      "ratio": 0.1314,
-      "text_length": 19822
+      "total_words": 14450,
+      "unique_words": 1162,
+      "total_tokens": 17100,
+      "fertility": 1.183391,
+      "text_length": 116129
     },
     "marathi": {
-      "unique_words": 804,
-      "total_tokens": 6979,
-      "ratio": 0.1152,
-      "text_length": 31986
+      "total_words": 15790,
+      "unique_words": 1172,
+      "total_tokens": 16690,
+      "fertility": 1.056998,
+      "text_length": 107619
     }
   },
   "score_info": {
-    "ratios": {
-      "english": 0.2035053554040896,
-      "hindi": 0.0896358543417367,
-      "telugu": 0.1313915857605178,
-      "marathi": 0.11520275111047427
+    "fertilities": {
+      "english": 1.1664804469273744,
+      "hindi": 1.0945194598888006,
+      "telugu": 1.1833910034602075,
+      "marathi": 1.0569981000633313
     },
-    "sorted_ratios": [
-      [
-        "hindi",
-        0.0896358543417367
-      ],
+    "sorted_fertilities": [
       [
         "marathi",
-        0.11520275111047427
+        1.0569981000633313
       ],
       [
-        "telugu",
-        0.1313915857605178
+        "hindi",
+        1.0945194598888006
       ],
       [
         "english",
-        0.2035053554040896
+        1.1664804469273744
+      ],
+      [
+        "telugu",
+        1.1833910034602075
       ]
     ],
-    "x_min": 0.0896358543417367,
-    "x_max": 0.2035053554040896,
-    "difference": 0.1138695010623529,
-    "score": 8781.98280198328
+    "x_min": 1.0569981000633313,
+    "x_max": 1.1833910034602075,
+    "difference": 0.12639290339687625,
+    "score": 7911.836607313149,
+    "all_under_1_2": true
   }
 }

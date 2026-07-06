@@ -14,7 +14,7 @@ LANGUAGES = {
     'english': ('en', 'India'),
     'hindi': ('hi', 'भारत'),
     'telugu': ('te', 'భారతదేశం'),
-    'marathi': ('mr', 'भारत')  # Using Marathi like your friend
+    'bengali': ('bn', 'ভারত')  # Using Bengali
 }
 
 def fetch_wikipedia_page(lang_code, page_title="India"):
